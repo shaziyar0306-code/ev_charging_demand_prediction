@@ -74,10 +74,3 @@ Main drivers of demand (feature importance and SHAP): a user's past average dema
 Highest demand per session: accommodation, bus garage and camping locations; busiest hours are 17:00-19:00.
 Class balance is 50/50 (median split), so oversampling, SMOTE and ADASYN made no difference.
 Full details: `docs/PROJECT_DOCUMENTATION.md`. Presentation: `presentation/`.
-
-## Git
-```bash
-git init
-git add .
-git commit -m "EV charging demand prediction project"
-```
