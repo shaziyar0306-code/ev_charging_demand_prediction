@@ -1,0 +1,11 @@
+feature_rule,weight
+UserPastAvgDemand > 17.37,10.593207385806048
+Location_market > 0.00,-3.1780145981427093
+Location_camping <= 0.00,-2.9635100657983364
+Location_bus garage <= 0.00,2.3846434099623095
+Location_sightseeing <= 0.00,2.334547606489859
+Location_accommodation <= 0.00,-1.877417983209383
+Location_apartment <= 0.00,-1.366376819035087
+1.00 < TimeOfDay_code <= 2.00,1.26095796836998
+Location_hotel <= 0.00,1.0958483065430311
+DayOfWeek > 5.00,0.7567933439985801
